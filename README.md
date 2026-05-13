@@ -1,2 +1,2 @@
-# gerenciamento-de-eletronicos
-gerenciar eletronicos
+# learnig banco de dados
+learning about sqlite
