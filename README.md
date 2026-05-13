@@ -1,2 +1,2 @@
-# learnig banco de dados
+# learning banco de dados
 learning about sqlite
